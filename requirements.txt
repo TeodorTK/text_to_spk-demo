@@ -1,0 +1,16 @@
+# ---- Web UI ----
+streamlit>=1.40
+
+# ---- PDF parsing ----
+pdfplumber>=0.11.4        # primary extractor (layout-aware, good with diacritics)
+pypdf>=5.1.0              # fallback extractor + metadata
+
+# ---- LLM providers (install both, use whichever key you have) ----
+anthropic>=0.69.0         # Claude API  (default provider)
+openai>=1.59.0            # OpenAI API  (alternative provider)
+
+# ---- Text to speech ----
+edge-tts>=7.0.0           # free Microsoft Neural voices, no API key needed
+
+# ---- Misc ----
+python-dotenv>=1.0.1      # loads .env
